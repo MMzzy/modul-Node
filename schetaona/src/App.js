@@ -1,13 +1,15 @@
-import Test from './komponente/Test';
 import './App.css';
+import Navbar from './components/Navbar';
+import Home from './pages/Home';
+import Footer from './components/Footer';
 
 function App() {
   return (
     <>
-      <Test />
-      <h2>Drugi Naslov</h2>
-    </>
-    
+      <Navbar/>
+      <Home/>
+      <Footer/>
+    </> 
   );
 }
 

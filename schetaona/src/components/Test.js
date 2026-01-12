@@ -3,7 +3,8 @@ import "./Test.css"
 const Test = () => {
   return (
     <>
-        <p className="novaKlasa">Hello, world!</p>
+        <p className="danger">Hello, world!</p>
+        <h2>Nesto novo</h2>
     </>  )
 }
 
